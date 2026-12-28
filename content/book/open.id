@@ -1,6 +1,4 @@
-book = (source, graph)
-    source:read()
-        @graph
+book (source,graph) = qualify (source.read,graph)
 
-open = book@{ stage = read }
-current = @member
+open = qualify (book,entries ("stage",read))
+current = access (world,"member")
