@@ -1,4 +1,4 @@
-book (source,graph) = qualify (source.read,graph)
+book (source,graph) = qualify (source:read,graph)
 
 open = qualify (book,entries ("stage",read))
 current = access (world,"member")

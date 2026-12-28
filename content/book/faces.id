@@ -1,6 +1,6 @@
 value = table key
 table key = replacement
-encoded = codec/encode source
-read = source.read
+encoded = codec.encode source
+read = source:read
 current = access (world,"member")
 compiled = qualify (thing,entries ("stage",compile))

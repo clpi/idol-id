@@ -1,4 +1,4 @@
-host language = qualify (language.graph,exact)
+host language = qualify (language:graph,exact)
 
 idol = host "idol"
 any = host (access (world,"language"))
